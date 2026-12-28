@@ -1,4 +1,4 @@
-name: CI
+name: Second Brain CI
 
 on:
   push:
