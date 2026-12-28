@@ -54,6 +54,14 @@ You can pair Second Brain with reusable **Agent Skills** (`SKILL.md`) so short `
 | `/kisa` | Concise bullet-point output mode (chainable with other commands). |
 | `/prompt` | Converts a rough request into a clean, copy-ready prompt without executing tasks. |
 | `/git` | Syncs the active repository cleanly with its configured Git remote. |
+| `naber` / `hi` | Standalone keyword micro-command: starts a 5-hour AI quota window or reports exact remaining reset time via CLI (`agy usage`) with minimal tokens. |
+
+#### Keyword Micro-Commands (`naber` / `hi` Quota Timer)
+
+Second Brain also supports ultra-lightweight single-word triggers (no `/` required) through tag/slug matching (`retrieve_small_talk_rule`) paired with a starter skill ([`examples/skills/quota-timer/SKILL.md`](./examples/skills/quota-timer/SKILL.md)). For example, sending bare `naber` or `hi`:
+- Skips heavy context retrieval and chatty greetings to save tokens.
+- Runs the local quota CLI (such as `agy usage`) when available, converts UTC reset timestamps to local time, and immediately reports whether timers are already active plus exact remaining time and percentage.
+- Falls back cleanly to a normal conversation whenever an actual task follows the greeting.
 
 #### The `/humanize` (Anti-AI-Slop) Workflow
 
@@ -71,6 +79,8 @@ Each custom command is just a small folder containing a single `SKILL.md` file w
 ```text
 ~/.agents/skills/
 ├── humanize/
+│   └── SKILL.md
+├── quota-timer/
 │   └── SKILL.md
 └── review-repo/
     └── SKILL.md
@@ -231,6 +241,14 @@ This repository is licensed under the [MIT License](./LICENSE).
 | `/kisa` | Kısa ve doğrudan maddeli yanıt verir (diğer komutlarla zincirlenebilir). |
 | `/prompt` | İsteği yürütmeden kopyalanabilir temiz bir prompt taslağına çevirir. |
 | `/git` | Aktif repoyu bağlı Git uzak deposuyla temiz şekilde eşitler. |
+| `naber` / `hi` | Tek kelimelik mikro komut: 5 saatlik AI kota sayacını minimum tokenla başlatır veya aktifse CLI (`agy usage`) üzerinden yenilenmeye kalan süreyi ve yüzdeyi anında bildirir. |
+
+#### Anahtar Kelime Mikro Komutları (`naber` / `hi` Kota Sayacı)
+
+2. Beyin, `/` işareti gerektirmeyen tek kelimelik özel kısayolları etiket/slug eşleşmesiyle (`retrieve_small_talk_rule`) doğal olarak destekler ([`examples/skills/quota-timer/SKILL.md`](./examples/skills/quota-timer/SKILL.md)). Örneğin tek başına `naber` veya `hi` gönderildiğinde:
+- Gereksiz bağlam çekimi ve uzun sohbet yanıtı atlanarak token tasarrufu sağlanır.
+- Ortamda canlı kota komutu (`agy usage` vb.) varsa UTC yenilenme saatini yerel saate çevirip sayaçların aktif olup olmadığını, kalan süreyi ve kalan yüzdeyi doğrudan yazar.
+- Mesajın yanında gerçek bir soru/görev varsa normal sohbet akışına geçer.
 
 #### `/humanize` (Doğal Yazım / Anti-AI Slop) Akışı
 
@@ -248,6 +266,8 @@ Her özel komut, içinde YAML üst bilgisi ve net adımlar bulunan tek bir `SKIL
 ```text
 ~/.agents/skills/
 ├── humanize/
+│   └── SKILL.md
+├── quota-timer/
 │   └── SKILL.md
 └── review-repo/
     └── SKILL.md
