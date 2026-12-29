@@ -15,6 +15,8 @@ A local-first, zero-dependency, model-agnostic **Second Brain** exposed over sta
 - **Obsidian-compatible vault:** Standard Markdown notes with YAML frontmatter, PARA folders (`00_Inbox`, `10_Projects`, `20_Areas`, `30_Resources`, `40_Archives`), and `[[wikilink]]` graph links.
 - **Local SQLite FTS5 (BM25):** Fast keyword + 1-hop graph retrieval with zero cloud dependency and zero extra API calls.
 
+> **Looking for the full multi-AI desktop studio?** [**PolyOffice Studio**](https://github.com/batuhan-elitok/PolyOffice-Studio) embeds this exact Second Brain engine alongside **Antigravity, Codex, Claude, Gemini & local Ollama** multi-account failover, **Parallel DAG Multi-Agent Teams**, and a **Universal PC Agent with 1-click Undo** — sharing the same live vault automatically.
+
 ---
 
 ### Core Features
@@ -201,6 +203,8 @@ This repository is licensed under the [GNU General Public License v3.0 (GPL-3.0)
 - **Sıfır `pip` paketi:** %100 saf Python standart kütüphanesi.
 - **Obsidian uyumlu kasa:** YAML frontmatter, PARA klasör yapısı (`00_Inbox`, `10_Projects`, `20_Areas`, `30_Resources`, `40_Archives`) ve `[[wikilink]]` bağlantıları.
 - **Yerel SQLite FTS5 (BM25):** İnternet ve ek API maliyeti olmadan hızlı arama ve 1-hop grafik gezintisi.
+
+> **Tam çoklu-AI masaüstü stüdyosunu mu arıyorsun?** [**PolyOffice Studio**](https://github.com/batuhan-elitok/PolyOffice-Studio), bu 2. Beyin motorunu yerleşik olarak içerir; **Antigravity, Codex, Claude, Gemini ve yerel Ollama** çoklu hesap yönetimi, **Paralel DAG Çoklu Ajan Ekipleri** ve **1-tık Geri Al destekli Evrensel PC Ajanı** ile aynı canlı hafıza kasasını doğrudan paylaşır.
 
 ---
 
