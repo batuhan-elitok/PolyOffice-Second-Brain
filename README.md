@@ -1,6 +1,6 @@
 # PolyOffice Second Brain (Standalone MCP)
 
-[![CI](https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml/badge.svg)](https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE) ![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)
+[![CI](https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml/badge.svg)](https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](./LICENSE) ![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)
 
 [🇬🇧 English](#english) · [🇹🇷 Türkçe](#turkce)
 
@@ -189,7 +189,7 @@ python install.py --uninstall
 
 ### License
 
-This repository is licensed under the [MIT License](./LICENSE).
+This repository is licensed under the [GNU General Public License v3.0 (GPL-3.0)](./LICENSE).
 
 ---
 
@@ -350,4 +350,4 @@ python install.py --uninstall
 
 ### Lisans
 
-Bu depo [MIT Lisansı](./LICENSE) ile lisanslanmıştır.
+Bu depo [GNU Genel Kamu Lisansı v3.0 (GPL-3.0)](./LICENSE) ile lisanslanmıştır.
